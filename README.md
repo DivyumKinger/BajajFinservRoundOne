@@ -72,5 +72,7 @@ curl https://bajajfinservroundone-production.up.railway.app/health
 
 ## Local Setup
 1. Clone repository.
-2. Add API Key in `application.properties`.
+2. Set the environment variable `GEMINI_API_KEY` with your Google AI API key.
+   - Mac/Linux: `export GEMINI_API_KEY=your_key_here`
+   - Windows: `set GEMINI_API_KEY=your_key_here`
 3. Run `mvn spring-boot:run`.
