@@ -1,0 +1,174 @@
+{
+	"info": {
+		"_postman_id": "bfhl-collection-id",
+		"name": "BFHL API Collection",
+		"description": "Collection to test the BFHL Spring Boot API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Health Check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/health",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"health"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Fibonacci Test",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fibonacci\": 7\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/bfhl",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"bfhl"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Prime Numbers Test",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"prime\": [2, 4, 7, 9, 11]\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/bfhl",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"bfhl"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "LCM Test",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"lcm\": [12, 18, 24]\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/bfhl",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"bfhl"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "HCF Test",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"hcf\": [24, 36, 60]\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/bfhl",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"bfhl"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AI Test",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"AI\": \"What is java?\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/bfhl",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"bfhl"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
